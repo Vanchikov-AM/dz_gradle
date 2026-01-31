@@ -1,0 +1,5 @@
+rootProject.name = 'dz_gradle'
+include 'db'
+include 'api'
+include 'service'
+
